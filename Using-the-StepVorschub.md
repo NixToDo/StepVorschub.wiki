@@ -11,20 +11,22 @@
 * A short button press will switch the increment / decrement of an encoder step.<br/>
 (Step width: 1.0 -> 0.1 -> 0.01 -> 1.0)
 * A long button press (> 1 sec.) will switch back to the "Main" menu.
-* If you enter the "Limit" menu accidentally, use the "Return" item.
-* You can't change the value anymore if you enter the "Limit" menu one time. Exit to the main menu and reenter it.
+* If you want to enter the "Limit" menu, two short button presses will switch to it.
+* You can't change the value anymore if you entered the "Limit" menu one time.<br/>
+Exit to the main menu and reenter it to be able to change the value again. The limits will be lost.
 
-### If you want to use the motion limit function with one stop only:
-* Make the first movement with the feed / thread function and stop the spindle manually at the position of your choice.
+## If you want to use the motion limit function with one stop only:
+* Make the first movement with the feed / thread function and stop the spindle manually at the position of your choice.<br/>
+If you have stoped the spindle too early you could restart it or turn it by hand. It has no influence.
 * Two short button presses will switch to the "Limit" menu.
 * Select the "1. Limit" by selecting it and a short press.
 * Every time the stepper reaches this position again it will stop here.
-* To delete the limits or to change the value, you have to go into the "Main" menu.
+* To delete this limit or to change the value, you have to go to the "Main" menu.
 
-### If you want to use the motion limit function with two stops:
+## If you want to use the motion limit function with two stops:
 * For the first limit do the instruction from above.
 * Make a second movement with the feed / thread function. Again with manual stopping the spindle.
 * Two short button presses will switch to the "Limit" menu again.
 * Select the "2. Limit" by selecting it and a short press.
-* Every time the stepper reaches one of the both positions it will stop there.
-* To delete the limits or to change the value, you have to go into the "Main" menu.
+* Every time the stepper reaches one of the both positions it will stop.
+* To delete the limits or to change the value, you have to go to the "Main" menu.
