@@ -9,7 +9,7 @@
 * A short button press will select the menu entry.
 * At a menu entry turning the encoder will change the shown value.
 * A short button press will switch the increment / decrement of an encoder step. (Step width: 1.0 -> 0.1 -> 0.01 -> 1.0)
-* A long button press (> 1 sec.) will switch back to the main menu.
+* A long button press (> 1 sec.) will switch back to the "Main" menu.
 * If you enter the "Limit" menu accidentally, use the "Return" item.
 * You can't change the value anymore if you enter the "Limit" menu one time. Exit to the main menu and reenter it.
 
