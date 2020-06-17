@@ -14,7 +14,11 @@
 * A long button press (> 1 sec.) will switch back to the "Main" menu.
 * If you want to enter the "Limit" menu, two short button presses will switch to it.
 * You can't change the value anymore if you entered the "Limit" menu one time.<br/>
-Exit to the main menu and reenter it to be able to change the value again. The limits will be lost.
+Exit to the main menu and reenter to be able to change the value again. The limits will be lost.
+
+## Precaution of loosing steps
+Due to "hard" relationship between encoder pulses and stepper motor step generation, you have to check the system limis befor real use! If the spindle start or stop is to fast the stepper may loose steps and the system lost its known position. Start / stop the spindle at lower speeds and change them slowly afterwards.
+See [How does it work](https://github.com/NixToDo/StepVorschub/wiki/How-does-it-work%3F) for details.
 
 ## If you want to use the motion limit function with one stop only:
 * Make the first movement with the feed / thread function and stop the spindle manually at the position of your choice.<br/>
