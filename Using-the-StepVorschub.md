@@ -1,5 +1,3 @@
-# Using the StepVorschub
-
 ## Top level usage:
 1. Select mode of operation: Feed, Thread metric or Thread imperial
 2. Set value per spindle turn. (Feed: mm/U, Thread metric: mm/U, Thread imperial: TPI)
