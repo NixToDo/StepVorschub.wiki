@@ -7,7 +7,8 @@
 ## Menu handling:
 * Turning the encoder will change the selected (>) menu entry. 
 * A short button press will select the menu entry.
-* At a menu entry turning the encoder will change the shown value.
+* At a menu entry turning the encoder will change the shown value.<br/>
+**Only change the value when the spindle has stoped!**
 * A short button press will switch the increment / decrement of an encoder step.<br/>
 (Step width: 1.0 -> 0.1 -> 0.01 -> 1.0)
 * A long button press (> 1 sec.) will switch back to the "Main" menu.
