@@ -35,3 +35,8 @@ If you have stoped the spindle too early you could restart it or turn it by hand
 * Select the "2. Limit" by selecting it and a short press.
 * Every time the stepper reaches one of the both positions it will stop.
 * To delete the limits or to change the value, you have to go to the "Main" menu.
+
+### Observe restart time after stopping at a limit
+If the motion stops at a limit and you leave the spindle turning for a while, nothing happen anymore.
+When you stop the spindle and starts it in reverse direction, the stepper motor will not move until all turns are "reversed". Think: All spindle turns between limit stop and spindle stop have to be turned back.<br/>
+Then the stepper motor starts moving as expected again.
